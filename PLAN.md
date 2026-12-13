@@ -28,7 +28,7 @@ Owner = the maintainer (holds a Deck, repo settings and release rights). Agent =
 | 6 | **Release candidate (priority 4).** Only after steps 1 to 4. Rebuild the Decky zip, refresh the manifest, publish checksums and notes that claim only what was measured. | Agent prepares, Owner publishes | Tagged pre-release; `docs/LIMITS.md` matches. |
 | 7 | **Independent testing (priority 6).** Point issue #9 at the release candidate. A hand-written tester call is the owner's choice, in one community that allows it. | Owner | One report from someone outside the project. |
 
-Kept alive, not expanded: reply to newcomers within 2 days and keep the existing `good first issue` items (#5 to #7, #22 to #25) accurate. No new outreach material, landing-page work or Projects board until step 1 is done. Dependency PRs merge only with passing tests. Keep personal names and secrets out of anything public; credit uses the login `hffgzktbcc-blip`.
+Kept alive, not expanded: reply to newcomers within 2 days and keep the existing `good first issue` items (#219 to #228) accurate. No new outreach material, landing-page work or Projects board until step 1 is done. Dependency PRs merge only with passing tests. Keep personal names and secrets out of anything public; credit uses the login `hffgzktbcc-blip`.
 
 ## Priorities and acceptance
 
