@@ -1,6 +1,6 @@
 {
   "name": "deckstream-decky",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DeckStream Quick Access Menu panel for Decky Loader",
   "type": "module",
   "scripts": {
