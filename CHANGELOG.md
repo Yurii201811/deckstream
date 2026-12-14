@@ -4,6 +4,9 @@ Notable changes to DeckStream.
 
 ## Unreleased
 
+### Added
+- `scripts/deck_ab.sh`, to compare cold starts of one game with different settings ([docs/AB_COLD_START.md](docs/AB_COLD_START.md)), and a launch-timing method ([docs/TIMING_A_LAUNCH.md](docs/TIMING_A_LAUNCH.md)). Ported from the predecessor runtime; the script is tested against a fake Deck home only, not on a Deck.
+
 ## 1.1.0
 
 ### Added

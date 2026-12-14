@@ -28,6 +28,7 @@ run_test "public_docs"      python3 scripts/test_check_public_docs.py
 run_test "early_launch_calc" python3 scripts/test_early_launch_calc.py
 run_test "replay_rig"        python3 scripts/test_replay_rig.py
 run_test "deck_smoke"        bash scripts/test_deck_smoke.sh
+run_test "deck_ab"           bash scripts/test_deck_ab.sh
 run_test "rollback_safety"   python3 scripts/test_rollback_safety.py
 run_test "suspend_resume"    python3 scripts/test_suspend_resume.py
 run_test "runner_lock"       bash scripts/test_runner_lock.sh
