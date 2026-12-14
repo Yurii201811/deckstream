@@ -89,6 +89,23 @@ project grew out of:
 The first launch of a game with no profile is slow when the server is far away. A NAS on your own network has far lower
 latency; that setup has not been benchmarked yet.
 
+### Predecessor numbers
+
+The table above and the two runs below come from the **predecessor runtime** (the code this project grew out of), on a
+cloud WebDAV store, on one upgraded Steam Deck, in October 2026. They are **not evidence for DeckStream's current
+build**: they do not count for [#9](https://github.com/hffgzktbcc-blip/deckstream/issues/9), for step 1 of
+[PLAN.md](PLAN.md) or for the 1.1.0 release gate. They are kept here as a reference point for the next measurements.
+
+| Date (2026) | Run | What was recorded |
+| :--- | :--- | :--- |
+| 13 Oct | Baldur's Gate 3, warm, started over SSH by the predecessor's `deck_smoke.sh` | fill 1 s, mounted at 11 s, launched at 13 s; loading screen at 95% at about 90 s; 2.6 MB/s network, average iowait 6%; clean stop |
+| 18 Oct | Cyberpunk 2077, Gaming Mode, started by the predecessor's `deck_smoke.sh` | Play 12:56:26; 12.88 GB fill 12:56:35–13:06:20 (9 min 45 s, 0 failed); launched 13:06:26; intro movie on screen 13:10; title screen 13:12 |
+
+The 18 October run fetched 12.88 GB although an earlier warm-up had already put 8.57 GB into the same cache. The
+predecessor's notes left that open.
+
+To record a run on the current build, follow [Timing a launch](docs/TIMING_A_LAUNCH.md).
+
 ---
 
 ## Setup
@@ -163,6 +180,8 @@ Record warm read logs with `DECKSTREAM_DEMAND_LOG=1`. The early-launch calculato
 it does not enable early launch. Replay timings describe this machine and the supplied workload/network settings,
 not Steam Deck launch times. The headless smoke harness is tested with mock SSH, including missing telemetry,
 missing processes, and cleanup; a real run requires your explicit host/key and an idle Deck.
+To compare cold starts of one game on the Deck (4 chunk streams, 1, or 1 with racing), see
+[A/B cold starts](docs/AB_COLD_START.md); its script has only been tested against a fake Deck home.
 Set `DECKSTREAM_SMOKE_STORAGE` to the Deck's storage path to check its free space (default `/home/deck`).
 It cannot validate menus, controller input, or playability. Clean-device verification remains in #9/#39;
 see [the evidence limits](docs/LIMITS.md).
